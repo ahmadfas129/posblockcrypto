@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "home": "Home",
+    "technology": "Technology",
+    "about": "About",
+    "pricing": "Pricing",
+    "login": "Login",
+    "signup": "Sign Up",
+    "admin": "Admin",
+    "dashboard": "Dashboard"
+  },
+  "hero": {
+    "title": "Next-Generation Blockchain Staking Platform",
+    "subtitle": "Secure, scalable, and efficient proof-of-stake infrastructure for the future of decentralized finance",
+    "cta": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "features": {
+    "title": "Why Choose PosBlockCrypto",
+    "subtitle": "Enterprise-grade blockchain solutions",
+    "feature1": {
+      "title": "Lightning Fast",
+      "description": "Ultra-low latency transactions with instant finality"
+    },
+    "feature2": {
+      "title": "Highly Secure",
+      "description": "Military-grade encryption and advanced security protocols"
+    },
+    "feature3": {
+      "title": "Scalable",
+      "description": "Handle millions of transactions per second"
+    },
+    "feature4": {
+      "title": "Eco-Friendly",
+      "description": "Energy-efficient proof-of-stake consensus"
+    }
+  },
+  "technology": {
+    "title": "Cutting-Edge Technology",
+    "subtitle": "Built on proven blockchain architecture",
+    "description": "Our platform leverages the latest advancements in distributed ledger technology to provide unmatched performance and reliability."
+  },
+  "ecosystem": {
+    "title": "Join Our Ecosystem",
+    "subtitle": "Be part of the future",
+    "description": "Connect with developers, validators, and enterprises building the next generation of blockchain applications."
+  },
+  "pricing": {
+    "title": "Choose Your Plan",
+    "subtitle": "Flexible pricing for every need",
+    "starter": "Starter",
+    "pro": "Pro",
+    "enterprise": "Enterprise",
+    "perMonth": "/month",
+    "subscribe": "Subscribe Now"
+  },
+  "footer": {
+    "company": "Company",
+    "product": "Product",
+    "resources": "Resources",
+    "legal": "Legal",
+    "rights": "All rights reserved"
+  },
+  "auth": {
+    "login": "Login to Your Account",
+    "signup": "Create Your Account",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full Name",
+    "loginButton": "Login",
+    "signupButton": "Sign Up",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "profile": "Profile",
+    "subscription": "Subscription Status",
+    "payments": "Payment History",
+    "logout": "Logout"
+  }
+}

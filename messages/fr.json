@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "technology": "Technologie",
+    "about": "À propos",
+    "pricing": "Tarifs",
+    "login": "Connexion",
+    "signup": "S'inscrire",
+    "admin": "Admin",
+    "dashboard": "Tableau de bord"
+  },
+  "hero": {
+    "title": "Plateforme de Staking Blockchain Nouvelle Génération",
+    "subtitle": "Infrastructure de preuve d'enjeu sécurisée, évolutive et efficace pour l'avenir de la finance décentralisée",
+    "cta": "Commencer",
+    "learnMore": "En savoir plus"
+  },
+  "features": {
+    "title": "Pourquoi choisir PosBlockCrypto",
+    "subtitle": "Solutions blockchain de qualité professionnelle",
+    "feature1": {
+      "title": "Ultra-rapide",
+      "description": "Transactions à latence ultra-faible avec finalité instantanée"
+    },
+    "feature2": {
+      "title": "Très sécurisé",
+      "description": "Cryptage de niveau militaire et protocoles de sécurité avancés"
+    },
+    "feature3": {
+      "title": "Évolutif",
+      "description": "Gérer des millions de transactions par seconde"
+    },
+    "feature4": {
+      "title": "Écologique",
+      "description": "Consensus de preuve d'enjeu économe en énergie"
+    }
+  },
+  "technology": {
+    "title": "Technologie de pointe",
+    "subtitle": "Construit sur une architecture blockchain éprouvée",
+    "description": "Notre plateforme exploite les dernières avancées en technologie de registre distribué pour offrir des performances et une fiabilité inégalées."
+  },
+  "ecosystem": {
+    "title": "Rejoignez notre écosystème",
+    "subtitle": "Faites partie de l'avenir",
+    "description": "Connectez-vous avec des développeurs, des validateurs et des entreprises qui construisent la prochaine génération d'applications blockchain."
+  },
+  "pricing": {
+    "title": "Choisissez votre forfait",
+    "subtitle": "Tarification flexible pour tous les besoins",
+    "starter": "Débutant",
+    "pro": "Pro",
+    "enterprise": "Entreprise",
+    "perMonth": "/mois",
+    "subscribe": "S'abonner maintenant"
+  },
+  "footer": {
+    "company": "Entreprise",
+    "product": "Produit",
+    "resources": "Ressources",
+    "legal": "Légal",
+    "rights": "Tous droits réservés"
+  },
+  "auth": {
+    "login": "Connexion à votre compte",
+    "signup": "Créer votre compte",
+    "email": "Email",
+    "password": "Mot de passe",
+    "name": "Nom complet",
+    "loginButton": "Se connecter",
+    "signupButton": "S'inscrire",
+    "noAccount": "Vous n'avez pas de compte?",
+    "hasAccount": "Vous avez déjà un compte?"
+  },
+  "dashboard": {
+    "welcome": "Bienvenue",
+    "profile": "Profil",
+    "subscription": "Statut d'abonnement",
+    "payments": "Historique des paiements",
+    "logout": "Déconnexion"
+  }
+}

@@ -1,0 +1,24 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dark teal background circle -->
+  <circle cx="100" cy="100" r="95" fill="#0D3B4D" stroke="#C6A85B" stroke-width="3"/>
+  
+  <!-- Blockchain hexagon pattern -->
+  <g opacity="0.3" stroke="#C6A85B" stroke-width="1.5" fill="none">
+    <polygon points="100,35 130,50 130,80 100,95 70,80 70,50" />
+    <polygon points="70,80 100,95 100,125 70,140 40,125 40,95" />
+    <polygon points="130,80 160,95 160,125 130,140 100,125 100,95" />
+    <polygon points="100,125 130,140 130,170 100,185 70,170 70,140" />
+  </g>
+  
+  <!-- Dollar symbol -->
+  <g fill="#C6A85B" stroke="#C6A85B" stroke-width="2">
+    <!-- Dollar sign S curve -->
+    <path d="M 85 70 Q 75 70 75 80 Q 75 85 82 87 L 100 92 L 118 97 Q 125 99 125 106 Q 125 115 115 115 L 85 115 M 100 60 L 100 130" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <!-- Vertical lines of $ -->
+    <line x1="96" y1="55" x2="96" y2="130" stroke-width="4" stroke-linecap="round"/>
+    <line x1="104" y1="55" x2="104" y2="130" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Outer glow effect -->
+  <circle cx="100" cy="100" r="95" fill="none" stroke="#C6A85B" stroke-width="1" opacity="0.5"/>
+</svg>

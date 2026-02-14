@@ -1,0 +1,11 @@
+{
+  "nav": {"home": "Home", "technology": "Tecnologia", "about": "Chi siamo", "pricing": "Prezzi", "login": "Accedi", "signup": "Registrati", "admin": "Admin", "dashboard": "Dashboard"},
+  "hero": {"title": "Piattaforma di Staking Blockchain di Nuova Generazione", "subtitle": "Infrastruttura proof-of-stake sicura, scalabile ed efficiente per il futuro della finanza decentralizzata", "cta": "Inizia", "learnMore": "Scopri di più"},
+  "features": {"title": "Perché scegliere PosBlockCrypto", "subtitle": "Soluzioni blockchain di livello aziendale", "feature1": {"title": "Velocissimo", "description": "Transazioni a latenza ultra-bassa con finalità istantanea"}, "feature2": {"title": "Altamente sicuro", "description": "Crittografia di livello militare e protocolli di sicurezza avanzati"}, "feature3": {"title": "Scalabile", "description": "Gestisce milioni di transazioni al secondo"}, "feature4": {"title": "Ecologico", "description": "Consenso proof-of-stake ad alta efficienza energetica"}},
+  "technology": {"title": "Tecnologia all'avanguardia", "subtitle": "Costruito su un'architettura blockchain collaudata", "description": "La nostra piattaforma sfrutta i più recenti progressi nella tecnologia di registro distribuito per fornire prestazioni e affidabilità senza pari."},
+  "ecosystem": {"title": "Unisciti al nostro ecosistema", "subtitle": "Fai parte del futuro", "description": "Connettiti con sviluppatori, validatori e aziende che stanno costruendo la prossima generazione di applicazioni blockchain."},
+  "pricing": {"title": "Scegli il tuo piano", "subtitle": "Prezzi flessibili per ogni esigenza", "starter": "Base", "pro": "Pro", "enterprise": "Enterprise", "perMonth": "/mese", "subscribe": "Iscriviti ora"},
+  "footer": {"company": "Azienda", "product": "Prodotto", "resources": "Risorse", "legal": "Legale", "rights": "Tutti i diritti riservati"},
+  "auth": {"login": "Accedi al tuo account", "signup": "Crea il tuo account", "email": "Email", "password": "Password", "name": "Nome completo", "loginButton": "Accedi", "signupButton": "Registrati", "noAccount": "Non hai un account?", "hasAccount": "Hai già un account?"},
+  "dashboard": {"welcome": "Benvenuto", "profile": "Profilo", "subscription": "Stato abbonamento", "payments": "Cronologia pagamenti", "logout": "Esci"}
+}

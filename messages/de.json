@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "technology": "Technologie",
+    "about": "Über uns",
+    "pricing": "Preise",
+    "login": "Anmelden",
+    "signup": "Registrieren",
+    "admin": "Admin",
+    "dashboard": "Dashboard"
+  },
+  "hero": {
+    "title": "Blockchain-Staking-Plattform der nächsten Generation",
+    "subtitle": "Sichere, skalierbare und effiziente Proof-of-Stake-Infrastruktur für die Zukunft dezentraler Finanzen",
+    "cta": "Loslegen",
+    "learnMore": "Mehr erfahren"
+  },
+  "features": {
+    "title": "Warum PosBlockCrypto wählen",
+    "subtitle": "Blockchain-Lösungen auf Enterprise-Niveau",
+    "feature1": {
+      "title": "Blitzschnell",
+      "description": "Ultra-niedrige Latenz-Transaktionen mit sofortiger Finalität"
+    },
+    "feature2": {
+      "title": "Hochsicher",
+      "description": "Militär-grade Verschlüsselung und fortschrittliche Sicherheitsprotokolle"
+    },
+    "feature3": {
+      "title": "Skalierbar",
+      "description": "Millionen von Transaktionen pro Sekunde verarbeiten"
+    },
+    "feature4": {
+      "title": "Umweltfreundlich",
+      "description": "Energieeffizienter Proof-of-Stake-Konsens"
+    }
+  },
+  "technology": {
+    "title": "Hochmoderne Technologie",
+    "subtitle": "Aufgebaut auf bewährter Blockchain-Architektur",
+    "description": "Unsere Plattform nutzt die neuesten Fortschritte in der Distributed-Ledger-Technologie, um unübertroffene Leistung und Zuverlässigkeit zu bieten."
+  },
+  "ecosystem": {
+    "title": "Treten Sie unserem Ökosystem bei",
+    "subtitle": "Seien Sie Teil der Zukunft",
+    "description": "Vernetzen Sie sich mit Entwicklern, Validatoren und Unternehmen, die die nächste Generation von Blockchain-Anwendungen aufbauen."
+  },
+  "pricing": {
+    "title": "Wählen Sie Ihren Plan",
+    "subtitle": "Flexible Preise für jeden Bedarf",
+    "starter": "Einsteiger",
+    "pro": "Pro",
+    "enterprise": "Unternehmen",
+    "perMonth": "/Monat",
+    "subscribe": "Jetzt abonnieren"
+  },
+  "footer": {
+    "company": "Unternehmen",
+    "product": "Produkt",
+    "resources": "Ressourcen",
+    "legal": "Rechtliches",
+    "rights": "Alle Rechte vorbehalten"
+  },
+  "auth": {
+    "login": "In Ihr Konto einloggen",
+    "signup": "Konto erstellen",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "name": "Vollständiger Name",
+    "loginButton": "Anmelden",
+    "signupButton": "Registrieren",
+    "noAccount": "Noch kein Konto?",
+    "hasAccount": "Bereits ein Konto?"
+  },
+  "dashboard": {
+    "welcome": "Willkommen",
+    "profile": "Profil",
+    "subscription": "Abonnementstatus",
+    "payments": "Zahlungshistorie",
+    "logout": "Abmelden"
+  }
+}

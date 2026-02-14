@@ -1,0 +1,11 @@
+{
+  "nav": {"home": "ホーム", "technology": "技術", "about": "について", "pricing": "料金", "login": "ログイン", "signup": "登録", "admin": "管理者", "dashboard": "ダッシュボード"},
+  "hero": {"title": "次世代ブロックチェーンステーキングプラットフォーム", "subtitle": "分散型金融の未来のための安全でスケーラブルかつ効率的なプルーフオブステークインフラストラクチャ", "cta": "始める", "learnMore": "詳細"},
+  "features": {"title": "PosBlockCryptoを選ぶ理由", "subtitle": "エンタープライズグレードのブロックチェーンソリューション", "feature1": {"title": "超高速", "description": "即時ファイナリティを備えた超低レイテンシトランザクション"}, "feature2": {"title": "高度なセキュリティ", "description": "軍事グレードの暗号化と高度なセキュリティプロトコル"}, "feature3": {"title": "スケーラブル", "description": "毎秒数百万のトランザクションを処理"}, "feature4": {"title": "環境に優しい", "description": "エネルギー効率の高いプルーフオブステークコンセンサス"}},
+  "technology": {"title": "最先端技術", "subtitle": "実績のあるブロックチェーンアーキテクチャに基づいて構築", "description": "当社のプラットフォームは、分散型台帳技術の最新の進歩を活用して、比類のないパフォーマンスと信頼性を提供します。"},
+  "ecosystem": {"title": "エコシステムに参加", "subtitle": "未来の一部になる", "description": "次世代のブロックチェーンアプリケーションを構築している開発者、バリデータ、企業とつながります。"},
+  "pricing": {"title": "プランを選択", "subtitle": "すべてのニーズに対応する柔軟な価格設定", "starter": "スターター", "pro": "プロ", "enterprise": "エンタープライズ", "perMonth": "/月", "subscribe": "今すぐ購読"},
+  "footer": {"company": "会社", "product": "製品", "resources": "リソース", "legal": "法的情報", "rights": "全著作権所有"},
+  "auth": {"login": "アカウントにログイン", "signup": "アカウントを作成", "email": "メール", "password": "パスワード", "name": "フルネーム", "loginButton": "ログイン", "signupButton": "登録", "noAccount": "アカウントをお持ちでないですか？", "hasAccount": "すでにアカウントをお持ちですか？"},
+  "dashboard": {"welcome": "ようこそ", "profile": "プロフィール", "subscription": "サブスクリプション状態", "payments": "支払い履歴", "logout": "ログアウト"}
+}

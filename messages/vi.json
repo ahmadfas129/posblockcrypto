@@ -1,0 +1,11 @@
+{
+  "nav": {"home": "Trang chủ", "technology": "Công nghệ", "about": "Giới thiệu", "pricing": "Giá", "login": "Đăng nhập", "signup": "Đăng ký", "admin": "Quản trị", "dashboard": "Bảng điều khiển"},
+  "hero": {"title": "Nền tảng Staking Blockchain Thế hệ mới", "subtitle": "Cơ sở hạ tầng bằng chứng cổ phần an toàn, có thể mở rộng và hiệu quả cho tương lai của tài chính phi tập trung", "cta": "Bắt đầu", "learnMore": "Tìm hiểu thêm"},
+  "features": {"title": "Tại sao chọn PosBlockCrypto", "subtitle": "Giải pháp blockchain cấp doanh nghiệp", "feature1": {"title": "Cực kỳ nhanh", "description": "Giao dịch độ trễ cực thấp với tính hoàn thiện tức thì"}, "feature2": {"title": "Bảo mật cao", "description": "Mã hóa cấp quân sự và các giao thức bảo mật tiên tiến"}, "feature3": {"title": "Có thể mở rộng", "description": "Xử lý hàng triệu giao dịch mỗi giây"}, "feature4": {"title": "Thân thiện với môi trường", "description": "Đồng thuận bằng chứng cổ phần tiết kiệm năng lượng"}},
+  "technology": {"title": "Công nghệ tiên tiến", "subtitle": "Được xây dựng trên kiến trúc blockchain đã được chứng minh", "description": "Nền tảng của chúng tôi tận dụng những tiến bộ mới nhất trong công nghệ sổ cái phân tán để cung cấp hiệu suất và độ tin cậy vô song."},
+  "ecosystem": {"title": "Tham gia Hệ sinh thái của chúng tôi", "subtitle": "Trở thành một phần của tương lai", "description": "Kết nối với các nhà phát triển, trình xác thực và doanh nghiệp đang xây dựng thế hệ ứng dụng blockchain tiếp theo."},
+  "pricing": {"title": "Chọn gói của bạn", "subtitle": "Giá linh hoạt cho mọi nhu cầu", "starter": "Khởi đầu", "pro": "Chuyên nghiệp", "enterprise": "Doanh nghiệp", "perMonth": "/tháng", "subscribe": "Đăng ký ngay"},
+  "footer": {"company": "Công ty", "product": "Sản phẩm", "resources": "Tài nguyên", "legal": "Pháp lý", "rights": "Đã đăng ký bản quyền"},
+  "auth": {"login": "Đăng nhập vào tài khoản của bạn", "signup": "Tạo tài khoản của bạn", "email": "Email", "password": "Mật khẩu", "name": "Họ và tên", "loginButton": "Đăng nhập", "signupButton": "Đăng ký", "noAccount": "Không có tài khoản?", "hasAccount": "Đã có tài khoản?"},
+  "dashboard": {"welcome": "Chào mừng", "profile": "Hồ sơ", "subscription": "Trạng thái đăng ký", "payments": "Lịch sử thanh toán", "logout": "Đăng xuất"}
+}

@@ -1,0 +1,11 @@
+{
+  "nav": {"home": "Hem", "technology": "Teknik", "about": "Om", "pricing": "Priser", "login": "Logga in", "signup": "Registrera", "admin": "Admin", "dashboard": "Instrumentpanel"},
+  "hero": {"title": "Nästa generations blockchain-stakingplattform", "subtitle": "Säker, skalbar och effektiv proof-of-stake-infrastruktur för framtiden för decentraliserad finans", "cta": "Kom igång", "learnMore": "Läs mer"},
+  "features": {"title": "Varför välja PosBlockCrypto", "subtitle": "Blockchain-lösningar på företagsnivå", "feature1": {"title": "Blixtsnabb", "description": "Ultralåg latens transaktioner med omedelbar slutgiltigheit"}, "feature2": {"title": "Mycket säker", "description": "Militär-gradskryptering och avancerade säkerhetsprotokoll"}, "feature3": {"title": "Skalbar", "description": "Hantera miljoner transaktioner per sekund"}, "feature4": {"title": "Miljövänlig", "description": "Energiefficient proof-of-stake-konsensus"}},
+  "technology": {"title": "Spjutspetsteknologi", "subtitle": "Byggd på beprövad blockchain-arkitektur", "description": "Vår plattform utnyttjar de senaste framstegen inom distribuerad ledger-teknologi för att ge oöverträffad prestanda och tillförlitlighet."},
+  "ecosystem": {"title": "Gå med i vårt ekosystem", "subtitle": "Var en del av framtiden", "description": "Anslut med utvecklare, validerare och företag som bygger nästa generation blockchain-applikationer."},
+  "pricing": {"title": "Välj din plan", "subtitle": "Flexibel prissättning för alla behov", "starter": "Starter", "pro": "Pro", "enterprise": "Enterprise", "perMonth": "/månad", "subscribe": "Prenumerera nu"},
+  "footer": {"company": "Företag", "product": "Produkt", "resources": "Resurser", "legal": "Juridiskt", "rights": "Alla rättigheter förbehållna"},
+  "auth": {"login": "Logga in på ditt konto", "signup": "Skapa ditt konto", "email": "E-post", "password": "Lösenord", "name": "Fullständigt namn", "loginButton": "Logga in", "signupButton": "Registrera", "noAccount": "Har du inget konto?", "hasAccount": "Har du redan ett konto?"},
+  "dashboard": {"welcome": "Välkommen", "profile": "Profil", "subscription": "Prenumerationsstatus", "payments": "Betalningshistorik", "logout": "Logga ut"}
+}

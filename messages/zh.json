@@ -1,0 +1,11 @@
+{
+  "nav": {"home": "首页", "technology": "技术", "about": "关于", "pricing": "定价", "login": "登录", "signup": "注册", "admin": "管理员", "dashboard": "仪表板"},
+  "hero": {"title": "下一代区块链质押平台", "subtitle": "为去中心化金融的未来提供安全、可扩展和高效的权益证明基础设施", "cta": "开始使用", "learnMore": "了解更多"},
+  "features": {"title": "为什么选择 PosBlockCrypto", "subtitle": "企业级区块链解决方案", "feature1": {"title": "闪电般快速", "description": "超低延迟交易，即时最终确认"}, "feature2": {"title": "高度安全", "description": "军事级加密和高级安全协议"}, "feature3": {"title": "可扩展", "description": "每秒处理数百万笔交易"}, "feature4": {"title": "环保", "description": "节能的权益证明共识"}},
+  "technology": {"title": "尖端技术", "subtitle": "基于经过验证的区块链架构", "description": "我们的平台利用分布式账本技术的最新进展，提供无与伦比的性能和可靠性。"},
+  "ecosystem": {"title": "加入我们的生态系统", "subtitle": "成为未来的一部分", "description": "与构建下一代区块链应用程序的开发人员、验证者和企业建立联系。"},
+  "pricing": {"title": "选择您的计划", "subtitle": "灵活定价满足各种需求", "starter": "入门版", "pro": "专业版", "enterprise": "企业版", "perMonth": "/月", "subscribe": "立即订阅"},
+  "footer": {"company": "公司", "product": "产品", "resources": "资源", "legal": "法律", "rights": "版权所有"},
+  "auth": {"login": "登录您的账户", "signup": "创建您的账户", "email": "电子邮件", "password": "密码", "name": "全名", "loginButton": "登录", "signupButton": "注册", "noAccount": "还没有账户？", "hasAccount": "已有账户？"},
+  "dashboard": {"welcome": "欢迎", "profile": "个人资料", "subscription": "订阅状态", "payments": "支付历史", "logout": "登出"}
+}

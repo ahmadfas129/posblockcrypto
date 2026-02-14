@@ -1,0 +1,11 @@
+{
+  "nav": {"home": "Home", "technology": "Technologie", "about": "Over", "pricing": "Prijzen", "login": "Inloggen", "signup": "Aanmelden", "admin": "Beheerder", "dashboard": "Dashboard"},
+  "hero": {"title": "Blockchain Staking Platform van de Volgende Generatie", "subtitle": "Veilige, schaalbare en efficiënte proof-of-stake infrastructuur voor de toekomst van gedecentraliseerde financiën", "cta": "Aan de slag", "learnMore": "Meer informatie"},
+  "features": {"title": "Waarom kiezen voor PosBlockCrypto", "subtitle": "Enterprise-grade blockchain-oplossingen", "feature1": {"title": "Bliksemsnelheidel", "description": "Ultra-lage latentie transacties met onmiddellijke finaliteit"}, "feature2": {"title": "Zeer veilig", "description": "Militaire versleuteling en geavanceerde beveiligingsprotocollen"}, "feature3": {"title": "Schaalbaar", "description": "Verwerk miljoenen transacties per seconde"}, "feature4": {"title": "Milieuvriendelijk", "description": "Energie-efficiënte proof-of-stake consensus"}},
+  "technology": {"title": "Geavanceerde technologie", "subtitle": "Gebouwd op bewezen blockchain-architectuur", "description": "Ons platform maakt gebruik van de nieuwste ontwikkelingen in gedistribueerde grootboektechnologie om ongeëvenaarde prestaties en betrouwbaarheid te bieden."},
+  "ecosystem": {"title": "Word lid van ons ecosysteem", "subtitle": "Wees onderdeel van de toekomst", "description": "Maak verbinding met ontwikkelaars, validators en bedrijven die de volgende generatie blockchain-applicaties bouwen."},
+  "pricing": {"title": "Kies uw plan", "subtitle": "Flexibele prijzen voor elke behoefte", "starter": "Starter", "pro": "Pro", "enterprise": "Enterprise", "perMonth": "/maand", "subscribe": "Nu abonneren"},
+  "footer": {"company": "Bedrijf", "product": "Product", "resources": "Bronnen", "legal": "Juridisch", "rights": "Alle rechten voorbehouden"},
+  "auth": {"login": "Log in op uw account", "signup": "Maak uw account aan", "email": "E-mail", "password": "Wachtwoord", "name": "Volledige naam", "loginButton": "Inloggen", "signupButton": "Aanmelden", "noAccount": "Heeft u geen account?", "hasAccount": "Heeft u al een account?"},
+  "dashboard": {"welcome": "Welkom", "profile": "Profiel", "subscription": "Abonnementsstatus", "payments": "Betalingsgeschiedenis", "logout": "Uitloggen"}
+}

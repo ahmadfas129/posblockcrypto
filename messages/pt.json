@@ -1,0 +1,11 @@
+{
+  "nav": {"home": "Início", "technology": "Tecnologia", "about": "Sobre", "pricing": "Preços", "login": "Entrar", "signup": "Registrar", "admin": "Admin", "dashboard": "Painel"},
+  "hero": {"title": "Plataforma de Staking Blockchain de Nova Geração", "subtitle": "Infraestrutura proof-of-stake segura, escalável e eficiente para o futuro das finanças descentralizadas", "cta": "Começar", "learnMore": "Saiba mais"},
+  "features": {"title": "Por que escolher PosBlockCrypto", "subtitle": "Soluções blockchain de nível empresarial", "feature1": {"title": "Ultra-rápido", "description": "Transações de latência ultra-baixa com finalidade instantânea"}, "feature2": {"title": "Altamente seguro", "description": "Criptografia de nível militar e protocolos de segurança avançados"}, "feature3": {"title": "Escalável", "description": "Lida com milhões de transações por segundo"}, "feature4": {"title": "Ecológico", "description": "Consenso proof-of-stake com eficiência energética"}},
+  "technology": {"title": "Tecnologia de ponta", "subtitle": "Construído em arquitetura blockchain comprovada", "description": "Nossa plataforma aproveita os mais recentes avanços em tecnologia de registro distribuído para fornecer desempenho e confiabilidade incomparáveis."},
+  "ecosystem": {"title": "Junte-se ao nosso ecossistema", "subtitle": "Faça parte do futuro", "description": "Conecte-se com desenvolvedores, validadores e empresas construindo a próxima geração de aplicações blockchain."},
+  "pricing": {"title": "Escolha seu plano", "subtitle": "Preços flexíveis para todas as necessidades", "starter": "Inicial", "pro": "Pro", "enterprise": "Enterprise", "perMonth": "/mês", "subscribe": "Assinar agora"},
+  "footer": {"company": "Empresa", "product": "Produto", "resources": "Recursos", "legal": "Legal", "rights": "Todos os direitos reservados"},
+  "auth": {"login": "Entre na sua conta", "signup": "Crie sua conta", "email": "Email", "password": "Senha", "name": "Nome completo", "loginButton": "Entrar", "signupButton": "Registrar", "noAccount": "Não tem uma conta?", "hasAccount": "Já tem uma conta?"},
+  "dashboard": {"welcome": "Bem-vindo", "profile": "Perfil", "subscription": "Status da assinatura", "payments": "Histórico de pagamentos", "logout": "Sair"}
+}

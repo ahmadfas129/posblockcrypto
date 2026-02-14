@@ -1,0 +1,11 @@
+{
+  "nav": {"home": "홈", "technology": "기술", "about": "소개", "pricing": "가격", "login": "로그인", "signup": "회원가입", "admin": "관리자", "dashboard": "대시보드"},
+  "hero": {"title": "차세대 블록체인 스테이킹 플랫폼", "subtitle": "탈중앙화 금융의 미래를 위한 안전하고 확장 가능하며 효율적인 지분 증명 인프라", "cta": "시작하기", "learnMore": "자세히 보기"},
+  "features": {"title": "PosBlockCrypto를 선택하는 이유", "subtitle": "엔터프라이즈급 블록체인 솔루션", "feature1": {"title": "초고속", "description": "즉각적인 최종성을 갖춘 초저지연 트랜잭션"}, "feature2": {"title": "고도의 보안", "description": "군사급 암호화 및 고급 보안 프로토콜"}, "feature3": {"title": "확장 가능", "description": "초당 수백만 건의 트랜잭션 처리"}, "feature4": {"title": "친환경", "description": "에너지 효율적인 지분 증명 합의"}},
+  "technology": {"title": "최첨단 기술", "subtitle": "검증된 블록체인 아키텍처 기반", "description": "우리 플랫폼은 분산 원장 기술의 최신 발전을 활용하여 비할 데 없는 성능과 신뢰성을 제공합니다."},
+  "ecosystem": {"title": "생태계에 참여하세요", "subtitle": "미래의 일부가 되세요", "description": "차세대 블록체인 애플리케이션을 구축하는 개발자, 검증자 및 기업과 연결하세요."},
+  "pricing": {"title": "플랜 선택", "subtitle": "모든 요구에 맞는 유연한 가격", "starter": "스타터", "pro": "프로", "enterprise": "엔터프라이즈", "perMonth": "/월", "subscribe": "지금 구독"},
+  "footer": {"company": "회사", "product": "제품", "resources": "리소스", "legal": "법률", "rights": "모든 권리 보유"},
+  "auth": {"login": "계정에 로그인", "signup": "계정 만들기", "email": "이메일", "password": "비밀번호", "name": "전체 이름", "loginButton": "로그인", "signupButton": "회원가입", "noAccount": "계정이 없으신가요?", "hasAccount": "이미 계정이 있으신가요?"},
+  "dashboard": {"welcome": "환영합니다", "profile": "프로필", "subscription": "구독 상태", "payments": "결제 내역", "logout": "로그아웃"}
+}

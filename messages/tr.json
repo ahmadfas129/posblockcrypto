@@ -1,0 +1,11 @@
+{
+  "nav": {"home": "Ana Sayfa", "technology": "Teknoloji", "about": "Hakkında", "pricing": "Fiyatlandırma", "login": "Giriş", "signup": "Kayıt Ol", "admin": "Yönetici", "dashboard": "Kontrol Paneli"},
+  "hero": {"title": "Yeni Nesil Blockchain Stake Platformu", "subtitle": "Merkezi olmayan finansın geleceği için güvenli, ölçeklenebilir ve verimli hisse kanıtı altyapısı", "cta": "Başlayın", "learnMore": "Daha Fazla Bilgi"},
+  "features": {"title": "Neden PosBlockCrypto", "subtitle": "Kurumsal düzeyde blockchain çözümleri", "feature1": {"title": "Şimşek Hızında", "description": "Anında kesinlik ile ultra düşük gecikme işlemleri"}, "feature2": {"title": "Son Derece Güvenli", "description": "Askeri düzeyde şifreleme ve gelişmiş güvenlik protokolleri"}, "feature3": {"title": "Ölçeklenebilir", "description": "Saniyede milyonlarca işlem gerçekleştirin"}, "feature4": {"title": "Çevre Dostu", "description": "Enerji verimli hisse kanıtı mutabakatı"}},
+  "technology": {"title": "Son Teknoloji", "subtitle": "Kanıtlanmış blockchain mimarisi üzerine inşa edilmiştir", "description": "Platformumuz, eşsiz performans ve güvenilirlik sağlamak için dağıtılmış defter teknolojisindeki en son gelişmelerden yararlanır."},
+  "ecosystem": {"title": "Ekosisteize Katılın", "subtitle": "Geleceğin bir parçası olun", "description": "Yeni nesil blockchain uygulamaları oluşturan geliştiriciler, doğrulayıcılar ve işletmelerle bağlantı kurun."},
+  "pricing": {"title": "Planınızı Seçin", "subtitle": "Her ihtiyaç için esnek fiyatlandırma", "starter": "Başlangıç", "pro": "Pro", "enterprise": "Kurumsal", "perMonth": "/ay", "subscribe": "Şimdi Abone Ol"},
+  "footer": {"company": "Şirket", "product": "Ürün", "resources": "Kaynaklar", "legal": "Yasal", "rights": "Tüm hakları saklıdır"},
+  "auth": {"login": "Hesabınıza giriş yapın", "signup": "Hesabınızı oluşturun", "email": "E-posta", "password": "Şifre", "name": "Tam Ad", "loginButton": "Giriş", "signupButton": "Kayıt Ol", "noAccount": "Hesabınız yok mu?", "hasAccount": "Zaten hesabınız var mı?"},
+  "dashboard": {"welcome": "Hoş geldiniz", "profile": "Profil", "subscription": "Abonelik Durumu", "payments": "Ödeme Geçmişi", "logout": "Çıkış"}
+}

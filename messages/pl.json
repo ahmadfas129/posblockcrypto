@@ -1,0 +1,11 @@
+{
+  "nav": {"home": "Strona główna", "technology": "Technologia", "about": "O nas", "pricing": "Cennik", "login": "Zaloguj", "signup": "Zarejestruj", "admin": "Administrator", "dashboard": "Panel"},
+  "hero": {"title": "Platforma stakingu blockchain nowej generacji", "subtitle": "Bezpieczna, skalowalna i wydajna infrastruktura proof-of-stake dla przyszłości zdecentralizowanych finansów", "cta": "Rozpocznij", "learnMore": "Dowiedz się więcej"},
+  "features": {"title": "Dlaczego warto wybrać PosBlockCrypto", "subtitle": "Rozwiązania blockchain na poziomie przedsiębiorstwa", "feature1": {"title": "Błyskawicznie szybki", "description": "Transakcje o ultra-niskim opóźnieniu z natychmiastową finalnością"}, "feature2": {"title": "Wysoce bezpieczny", "description": "Szyfrowanie na poziomie wojskowym i zaawansowane protokoły bezpieczeństwa"}, "feature3": {"title": "Skalowalny", "description": "Obsługuj miliony transakcji na sekundę"}, "feature4": {"title": "Przyjazny dla środowiska", "description": "Energooszczędny konsensus proof-of-stake"}},
+  "technology": {"title": "Najnowocześniejsza technologia", "subtitle": "Zbudowana na sprawdzonej architekturze blockchain", "description": "Nasza platforma wykorzystuje najnowsze osiągnięcia w technologii rozproszonej księgi, aby zapewnić niezrównaną wydajność i niezawodność."},
+  "ecosystem": {"title": "Dołącz do naszego ekosystemu", "subtitle": "Bądź częścią przyszłości", "description": "Połącz się z programistami, walidatorami i przedsiębiorstwami budującymi następną generację aplikacji blockchain."},
+  "pricing": {"title": "Wybierz swój plan", "subtitle": "Elastyczne ceny dla każdej potrzeby", "starter": "Starter", "pro": "Pro", "enterprise": "Enterprise", "perMonth": "/miesiąc", "subscribe": "Subskrybuj teraz"},
+  "footer": {"company": "Firma", "product": "Produkt", "resources": "Zasoby", "legal": "Prawne", "rights": "Wszelkie prawa zastrzeżone"},
+  "auth": {"login": "Zaloguj się na swoje konto", "signup": "Utwórz konto", "email": "E-mail", "password": "Hasło", "name": "Pełne imię i nazwisko", "loginButton": "Zaloguj", "signupButton": "Zarejestruj", "noAccount": "Nie masz konta?", "hasAccount": "Masz już konto?"},
+  "dashboard": {"welcome": "Witamy", "profile": "Profil", "subscription": "Status subskrypcji", "payments": "Historia płatności", "logout": "Wyloguj"}
+}

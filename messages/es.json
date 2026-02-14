@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "technology": "Tecnología",
+    "about": "Acerca de",
+    "pricing": "Precios",
+    "login": "Iniciar sesión",
+    "signup": "Registrarse",
+    "admin": "Administrador",
+    "dashboard": "Panel"
+  },
+  "hero": {
+    "title": "Plataforma de Staking Blockchain de Nueva Generación",
+    "subtitle": "Infraestructura de prueba de participación segura, escalable y eficiente para el futuro de las finanzas descentralizadas",
+    "cta": "Comenzar",
+    "learnMore": "Más información"
+  },
+  "features": {
+    "title": "Por qué elegir PosBlockCrypto",
+    "subtitle": "Soluciones blockchain de nivel empresarial",
+    "feature1": {
+      "title": "Ultrarrápido",
+      "description": "Transacciones de latencia ultrabaja con finalidad instantánea"
+    },
+    "feature2": {
+      "title": "Altamente seguro",
+      "description": "Cifrado de grado militar y protocolos de seguridad avanzados"
+    },
+    "feature3": {
+      "title": "Escalable",
+      "description": "Maneja millones de transacciones por segundo"
+    },
+    "feature4": {
+      "title": "Ecológico",
+      "description": "Consenso de prueba de participación energéticamente eficiente"
+    }
+  },
+  "technology": {
+    "title": "Tecnología de vanguardia",
+    "subtitle": "Construido sobre arquitectura blockchain probada",
+    "description": "Nuestra plataforma aprovecha los últimos avances en tecnología de contabilidad distribuida para brindar un rendimiento y confiabilidad incomparables."
+  },
+  "ecosystem": {
+    "title": "Únete a nuestro ecosistema",
+    "subtitle": "Sé parte del futuro",
+    "description": "Conéctate con desarrolladores, validadores y empresas que construyen la próxima generación de aplicaciones blockchain."
+  },
+  "pricing": {
+    "title": "Elige tu plan",
+    "subtitle": "Precios flexibles para cada necesidad",
+    "starter": "Inicial",
+    "pro": "Profesional",
+    "enterprise": "Empresarial",
+    "perMonth": "/mes",
+    "subscribe": "Suscribirse ahora"
+  },
+  "footer": {
+    "company": "Empresa",
+    "product": "Producto",
+    "resources": "Recursos",
+    "legal": "Legal",
+    "rights": "Todos los derechos reservados"
+  },
+  "auth": {
+    "login": "Inicia sesión en tu cuenta",
+    "signup": "Crea tu cuenta",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "name": "Nombre completo",
+    "loginButton": "Iniciar sesión",
+    "signupButton": "Registrarse",
+    "noAccount": "¿No tienes una cuenta?",
+    "hasAccount": "¿Ya tienes una cuenta?"
+  },
+  "dashboard": {
+    "welcome": "Bienvenido",
+    "profile": "Perfil",
+    "subscription": "Estado de suscripción",
+    "payments": "Historial de pagos",
+    "logout": "Cerrar sesión"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "nav": {"home": "Beranda", "technology": "Teknologi", "about": "Tentang", "pricing": "Harga", "login": "Masuk", "signup": "Daftar", "admin": "Admin", "dashboard": "Dasbor"},
+  "hero": {"title": "Platform Staking Blockchain Generasi Berikutnya", "subtitle": "Infrastruktur proof-of-stake yang aman, skalabel, dan efisien untuk masa depan keuangan terdesentralisasi", "cta": "Mulai", "learnMore": "Pelajari Lebih Lanjut"},
+  "features": {"title": "Mengapa Memilih PosBlockCrypto", "subtitle": "Solusi blockchain tingkat enterprise", "feature1": {"title": "Sangat Cepat", "description": "Transaksi latensi ultra-rendah dengan finalitas instan"}, "feature2": {"title": "Sangat Aman", "description": "Enkripsi tingkat militer dan protokol keamanan canggih"}, "feature3": {"title": "Skalabel", "description": "Menangani jutaan transaksi per detik"}, "feature4": {"title": "Ramah Lingkungan", "description": "Konsensus proof-of-stake hemat energi"}},
+  "technology": {"title": "Teknologi Mutakhir", "subtitle": "Dibangun di atas arsitektur blockchain yang terbukti", "description": "Platform kami memanfaatkan kemajuan terbaru dalam teknologi buku besar terdistribusi untuk memberikan kinerja dan keandalan yang tak tertandingi."},
+  "ecosystem": {"title": "Bergabunglah dengan Ekosistem Kami", "subtitle": "Jadilah bagian dari masa depan", "description": "Terhubung dengan pengembang, validator, dan perusahaan yang membangun generasi berikutnya aplikasi blockchain."},
+  "pricing": {"title": "Pilih Paket Anda", "subtitle": "Harga fleksibel untuk setiap kebutuhan", "starter": "Pemula", "pro": "Pro", "enterprise": "Enterprise", "perMonth": "/bulan", "subscribe": "Berlangganan Sekarang"},
+  "footer": {"company": "Perusahaan", "product": "Produk", "resources": "Sumber Daya", "legal": "Hukum", "rights": "Hak cipta dilindungi"},
+  "auth": {"login": "Masuk ke Akun Anda", "signup": "Buat Akun Anda", "email": "Email", "password": "Kata Sandi", "name": "Nama Lengkap", "loginButton": "Masuk", "signupButton": "Daftar", "noAccount": "Tidak punya akun?", "hasAccount": "Sudah punya akun?"},
+  "dashboard": {"welcome": "Selamat datang", "profile": "Profil", "subscription": "Status Langganan", "payments": "Riwayat Pembayaran", "logout": "Keluar"}
+}
